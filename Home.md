@@ -2,6 +2,10 @@
 
 このWikiは、PCキーボードNanajuの資料とファームウェアを保管しています。
 
+## 取扱説明書
+
+- [Nanaju 取扱説明書](https://github.com/hajimen/nanaju/wiki/Nanaju-%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8)
+
 ## ファームウェア
 
 - [uf2ファイル](https://github.com/hajimen/nanaju-vial-qmk/releases)
