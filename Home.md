@@ -16,7 +16,7 @@
 
 - [KVMスイッチで不具合がある場合](https://github.com/hajimen/nanaju/wiki/KVM%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%A7%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%8C%E3%81%82%E3%82%8B%E5%A0%B4%E5%90%88)
 - [ジョイスティックボタン](https://github.com/hajimen/nanaju/wiki/%E3%82%B8%E3%83%A7%E3%82%A4%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%9C%E3%82%BF%E3%83%B3)
-- NKRO
+- [NKROを有効化するには](https://github.com/hajimen/nanaju/wiki/NKRO%E3%82%92%E6%9C%89%E5%8A%B9%E5%8C%96%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF)
 
 ## 設計思想
 
