@@ -12,6 +12,12 @@
 - [ソースコード](https://github.com/hajimen/nanaju-vial-qmk)
 - [ファームウェアの解説](https://github.com/hajimen/nanaju/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A7%A3%E8%AA%AC)
 
+## 高度な使い方
+
+- [KVMスイッチで不具合がある場合](https://github.com/hajimen/nanaju/wiki/KVM%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%A7%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%8C%E3%81%82%E3%82%8B%E5%A0%B4%E5%90%88)
+- [ジョイスティックボタン](https://github.com/hajimen/nanaju/wiki/%E3%82%B8%E3%83%A7%E3%82%A4%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%9C%E3%82%BF%E3%83%B3)
+- NKRO
+
 ## 設計思想
 
 - [『フォークの歯はなぜ四本になったか』](https://github.com/hajimen/nanaju/wiki/%E3%80%8E%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%AE%E6%AD%AF%E3%81%AF%E3%81%AA%E3%81%9C%E5%9B%9B%E6%9C%AC%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%8B%E3%80%8F)
