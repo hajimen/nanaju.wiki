@@ -127,4 +127,4 @@ WebHIDが有効なブラウザ（Chromeなど）で、 [vial.rocks](https://vial
 
 ## お問い合わせ先
 
-本製品についてのお問い合わせは、DecentKeyboardsにお寄せください。Booth 店： [decentkeyboards.booth.pm](https://decentkeyboards.booth.pm)
+本製品についてのお問い合わせは、DecentKeyboardsにお寄せください。Booth店： [decentkeyboards.booth.pm](https://decentkeyboards.booth.pm)
