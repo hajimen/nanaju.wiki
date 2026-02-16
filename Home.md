@@ -24,6 +24,7 @@
 - [『フォークの歯はなぜ四本になったか』](https://github.com/hajimen/nanaju/wiki/%E3%80%8E%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%AE%E6%AD%AF%E3%81%AF%E3%81%AA%E3%81%9C%E5%9B%9B%E6%9C%AC%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%8B%E3%80%8F)
 - [小さなキーボードを求めた人々のごく短い歴史](https://github.com/hajimen/nanaju/wiki/%E5%B0%8F%E3%81%95%E3%81%AA%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%92%E6%B1%82%E3%82%81%E3%81%9F%E4%BA%BA%E3%80%85%E3%81%AE%E3%81%94%E3%81%8F%E7%9F%AD%E3%81%84%E6%AD%B4%E5%8F%B2)
 - [すべての悪いアイデアを取り除く](https://github.com/hajimen/nanaju/wiki/%E3%81%99%E3%81%B9%E3%81%A6%E3%81%AE%E6%82%AA%E3%81%84%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2%E3%82%92%E5%8F%96%E3%82%8A%E9%99%A4%E3%81%8F)
+- [キーと印字の取捨選択](https://github.com/hajimen/nanaju/wiki/%E3%82%AD%E3%83%BC%E3%81%A8%E5%8D%B0%E5%AD%97%E3%81%AE%E5%8F%96%E6%8D%A8%E9%81%B8%E6%8A%9E)
 
 ## ハードウェアの技術資料
 
