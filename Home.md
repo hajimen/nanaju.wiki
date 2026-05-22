@@ -6,7 +6,7 @@
 
 - [Nanaju 取扱説明書](https://github.com/hajimen/nanaju/wiki/Nanaju-%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8)
 
-## キーアサイン
+## 出荷時のキーアサイン
 
 - [Windows 米国配列](https://github.com/hajimen/nanaju/wiki/Windows-%E7%B1%B3%E5%9B%BD%E9%85%8D%E5%88%97)
 - [Windows JIS配列](https://github.com/hajimen/nanaju/wiki/Windows-JIS%E9%85%8D%E5%88%97)
