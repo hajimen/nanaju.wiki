@@ -41,6 +41,7 @@
 - [底面カバー](https://github.com/hajimen/nanaju/wiki/%E5%BA%95%E9%9D%A2%E3%82%AB%E3%83%90%E3%83%BC)
 - [ESDイミュニティ試験報告書](https://github.com/hajimen/nanaju/wiki/ESD%E3%82%A4%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E8%A9%A6%E9%A8%93%E5%A0%B1%E5%91%8A%E6%9B%B8)
 - [Nanajuキット　組立説明書　2026年4月25日版.pdf](https://github.com/user-attachments/files/28145195/20260425.pdf)
+- [Keyboard Layout Editor用JSONファイル](https://github.com/user-attachments/files/28145556/nanaju-kle.json)
 
 ## 3Dモデル
 
